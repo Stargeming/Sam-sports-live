@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SAM Sports Live</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <div class="brand">🏆 SAM <span>SPORTS LIVE</span></div>
+  <div class="subtitle">Your world of sports, live</div>
+</header>
+
+<nav class="tabs">
+  <button class="active" onclick="loadSport('cricket',this)">🏏 Cricket</button>
+  <button onclick="loadSport('football',this)">⚽ Football</button>
+  <button onclick="loadSport('tennis',this)">🎾 Tennis</button>
+  <button onclick="loadSport('basketball',this)">🏀 Basketball</button>
+</nav>
+
+<main>
+  <div class="heading">
+    <div>
+      <h2 id="sportTitle">Cricket Scores</h2>
+      <p>Live and recent matches</p>
+    </div>
+    <button class="refresh" onclick="loadSport(currentSport)">↻ Refresh</button>
+  </div>
+
+  <div class="status" id="status">Loading scores...</div>
+  <section id="matches" class="matches"></section>
+
+  <section class="upcoming">
+    <h2>📅 Upcoming Fixtures</h2>
+    <p>Upcoming schedules will be added with a fixtures data source in the next update. This version does not show invented match times.</p>
+  </section>
+
+  <footer>
+    <a href="https://sportscore.com/" target="_blank" rel="dofollow">
+      Powered by SportScore
+    </a>
+    <p>Scores are supplied by the sports data provider.</p>
+  </footer>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>
